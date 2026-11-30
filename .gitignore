@@ -1,0 +1,11 @@
+build/
+dist/
+
+reference/
+workplace/
+report/
+
+code1.asm
+output.obj
+assembler.spec
+test.txt
